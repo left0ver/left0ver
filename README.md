@@ -29,8 +29,8 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Other      20 mins               █████████████████████▓░░░   87.03 %
-Markdown   3 mins                ███▒░░░░░░░░░░░░░░░░░░░░░   12.97 %
+Other      8 mins                ██████████████████▒░░░░░░   73.19 %
+Markdown   3 mins                ██████▓░░░░░░░░░░░░░░░░░░   26.81 %
 ```
 
 <!--END_SECTION:waka-->
