@@ -29,7 +29,11 @@
 <!--START_SECTION:waka-->
 
 ```txt
-No activity tracked
+Python        50 mins               █████████████▓░░░░░░░░░░░   54.44 %
+Image (png)   18 mins               █████░░░░░░░░░░░░░░░░░░░░   20.14 %
+Image (svg)   11 mins               ███░░░░░░░░░░░░░░░░░░░░░░   12.64 %
+Markdown      6 mins                █▓░░░░░░░░░░░░░░░░░░░░░░░   06.62 %
+Git Config    4 mins                █▒░░░░░░░░░░░░░░░░░░░░░░░   05.31 %
 ```
 
 <!--END_SECTION:waka-->
